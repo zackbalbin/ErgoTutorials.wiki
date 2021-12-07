@@ -1,1 +1,1 @@
-Welcome to the ErgoTutorials wiki!
+ErgoTutorials Wiki
